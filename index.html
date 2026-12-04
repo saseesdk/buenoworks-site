@@ -2,33 +2,61 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bueno Works · Small games and apps</title>
-<meta name="description" content="Bueno Works makes small games and apps: Stryde, a running game where you claim your city, and Specimens, a naturalist logic puzzle. Both coming soon.">
+<meta name="description" content="Bueno Works is an independent studio. Stryde turns your runs into territory you own on the map. Specimens is a logic puzzle where every solve brings a living creature to your collection. Both free on Google Play.">
 <meta name="theme-color" content="#f3eee5">
-<meta property="og:title" content="Bueno Works">
-<meta property="og:description" content="Small games and apps. Stryde and Specimens, coming soon.">
-<meta property="og:image" content="https://buenoworks.app/img/specimens-icon.png">
+<link rel="canonical" href="https://buenoworks.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buenoworks.app/">
+<meta property="og:title" content="Bueno Works · Small games and apps">
+<meta property="og:description" content="Stryde: run a loop, own the land inside it. Specimens: logic puzzles with living creatures. Both free on Google Play.">
+<meta property="og:image" content="https://buenoworks.app/img/specimens-icon-512.png">
 <link rel="icon" href="/img/specimens-icon.png">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://buenoworks.app/#org","name":"Bueno Works","url":"https://buenoworks.app/","email":"support@buenoworks.app","logo":"https://buenoworks.app/img/specimens-icon-512.png"},
+ {"@type":"MobileApplication","name":"Stryde: Run & Claim Your Turf","operatingSystem":"Android","applicationCategory":"HealthApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"installUrl":"https://play.google.com/store/apps/details?id=io.stepearn.step_earn","url":"https://stryde.buenoworks.app/","publisher":{"@id":"https://buenoworks.app/#org"}},
+ {"@type":"MobileApplication","name":"Specimens: Logic Puzzle Race","operatingSystem":"Android","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"installUrl":"https://play.google.com/store/apps/details?id=com.vaultrush.game","url":"https://specimens.buenoworks.app/","publisher":{"@id":"https://buenoworks.app/#org"}}
+]}
+</script>
 </head><body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <a class="mark" href="/">bueno <i>works</i></a>
-  <nav><a href="#stryde">Stryde</a><a href="#specimens">Specimens</a><a href="mailto:support@buenoworks.app">Contact</a></nav>
+  <nav aria-label="Main"><a href="#stryde">Stryde</a><a href="#specimens">Specimens</a><a href="#how">How we build</a><a href="#support">Support</a></nav>
 </header>
 
-<main>
+<main id="main">
 <section class="intro">
+  <p class="kicker"><span class="dot" aria-hidden="true"></span>Two apps, both live on Google Play</p>
   <h1>Small games and apps for the in-between moments.</h1>
   <p>Bueno Works is an independent studio. We make things you open on a run, on a commute, or with a cup of tea, and close feeling a little better.</p>
+  <div class="jump">
+    <a href="#stryde" class="pick stryde-pick"><img src="/img/stryde-icon.png" alt="" width="44" height="44"><span><b>Stryde</b><small>Running game</small></span></a>
+    <a href="#specimens" class="pick spec-pick"><img src="/img/specimens-icon.png" alt="" width="44" height="44"><span><b>Specimens</b><small>Logic puzzle</small></span></a>
+  </div>
 </section>
 
 <section class="world stryde" id="stryde" aria-labelledby="stryde-h">
   <div class="world-in reveal">
     <div>
-      <div class="app-head"><img src="/img/stryde-icon.png" alt=""><div><h3>Stryde</h3><small>Running · Launching 7 Nov</small></div></div>
+      <div class="app-head"><img src="/img/stryde-icon.png" alt="" width="64" height="64"><div><h3>Stryde</h3><small>Running · Free on Google Play</small></div></div>
       <h2 id="stryde-h">Run a loop. <em>Own the land</em> inside it.</h2>
-      <p>Close a loop on a run and the streets inside are yours, until someone takes them back. Coins for every kilometre, rival runners, and every run replayed in 3D.</p>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=io.stepearn.step_earn&amp;utm_source=studio&amp;utm_campaign=prereg" target="_blank" rel="noopener">Pre-register on Google Play</a> <a class="cta ghost" href="https://stryde.buenoworks.app">See Stryde <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p>Close a loop on a run and the streets inside are yours, until someone takes them back. Stryde turns your city into a map you play on.</p>
+      <ul class="feats">
+        <li><b>Claim territory.</b> Every closed loop paints your colour onto the map. A block, a park, a whole neighbourhood.</li>
+        <li><b>Take it back.</b> Other runners can cut through your land. So you lace up and run it back, bigger.</li>
+        <li><b>Race your team.</b> Join a team and climb the leaderboard together.</li>
+        <li><b>Coins for every kilometre.</b> Spend them on new runner looks. Your legs are the only way to earn them.</li>
+        <li><b>Every run in 3D.</b> Watch your route rise through the streets, then save it as a video for your crew.</li>
+        <li><b>Your map, not your address.</b> The first and last 200 m of every run are hidden from the community map.</li>
+      </ul>
+      <div class="ctas">
+        <a class="badge" href="https://play.google.com/store/apps/details?id=io.stepearn.step_earn&amp;utm_source=studio&amp;utm_campaign=home" target="_blank" rel="noopener"><img src="/img/google-play-badge.png" alt="Get Stryde on Google Play" width="194" height="75"></a>
+        <a class="cta ghost" href="https://stryde.buenoworks.app">See Stryde <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <p class="small">Android today. iPhone is on the way: <a href="https://stryde.buenoworks.app/#join">leave your email</a>.</p>
     </div>
     <svg class="stryde-map" viewBox="0 0 520 420" role="img" aria-label="A night street map where a lime running loop closes and the blocks inside light up">
       <rect width="520" height="420" fill="#0a0d12"/>
@@ -48,21 +76,27 @@
 <section class="world specimens flip" id="specimens" aria-labelledby="spec-h">
   <div class="world-in reveal">
     <div>
-      <div class="app-head"><img src="/img/specimens-icon.png" alt=""><div><h3>Specimens</h3><small>Logic puzzle · Coming soon</small></div></div>
+      <div class="app-head"><img src="/img/specimens-icon.png" alt="" width="64" height="64"><div><h3>Specimens</h3><small>Logic puzzle · Free on Google Play</small></div></div>
       <h2 id="spec-h">A cabinet of puzzles, <em>one specimen at a time.</em></h2>
+      <p>For fans of Sudoku and Star Battle. Every puzzle you solve brings a living creature to life for your collection.</p>
       <ul class="rules">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg><span>Place one specimen in every row, every column and every region.</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M6 6l12 12"/></svg><span>No two specimens may touch, not even corner to corner.</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>Over a thousand puzzles, each with exactly one answer, never a guess.</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M9 3v6m6-6v6"/></svg><span>A new Daily Puzzle each morning, and 18 living specimens to collect in your journal.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg><span>One creature in every row, column and coloured region, never touching, not even diagonally. Exactly one answer, never a guess.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Race a friend on the same board. First correct answer wins, but one wrong move ends the race.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg><span>18 living specimens: butterflies flutter, the owl blinks, the chameleon flicks its tongue. Rare finds for loyal streaks.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M9 3v6m6-6v6"/></svg><span>A new Daily Puzzle each morning, the same for everyone, and over a thousand more from gentle 4×4 to devious 9×9.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>No account needed. Sign in with Google only if you want your progress on another phone.</span></li>
       </ul>
-      <form class="join" data-app="specimens" data-source="buenoworks-home" novalidate>
+      <div class="ctas">
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.vaultrush.game&amp;utm_source=studio&amp;utm_campaign=home" target="_blank" rel="noopener"><img src="/img/google-play-badge.png" alt="Get Specimens on Google Play" width="194" height="75"></a>
+        <a class="cta ghost" href="https://specimens.buenoworks.app">See Specimens <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <form class="join" data-app="specimens" data-source="buenoworks-home-ios" novalidate>
         <label class="sr-only" for="email-s">Email address</label>
         <input id="email-s" type="email" name="email" placeholder="your@email.com" autocomplete="email" required>
         <input class="trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button type="submit">Tell me at launch</button>
+        <button type="submit">Tell me on iPhone</button>
       </form>
-      <p class="join-note" aria-live="polite">One email when Specimens opens. Nothing else.</p>
+      <p class="join-note" aria-live="polite">On iPhone? One email when Specimens reaches the App Store. Nothing else.</p>
     </div>
     <div class="drawer" role="img" aria-label="A specimen drawer with a blue morpho and a monarch butterfly, wings slowly beating">
       <div class="pin m1"><img class="wl" src="/img/blue_morpho_wing_left.png" alt=""><img class="wr" src="/img/blue_morpho_wing_right.png" alt=""><img src="/img/blue_morpho_body.png" alt=""><img src="/img/blue_morpho_antenna_left.png" alt=""><img src="/img/blue_morpho_antenna_right.png" alt=""></div>
@@ -73,15 +107,30 @@
   </div>
 </section>
 
-<section class="about">
-  <h2>Say hello.</h2>
+<section class="how" id="how" aria-labelledby="how-h">
+  <h2 id="how-h">How we build.</h2>
+  <div class="cards">
+    <article><h3>Small on purpose</h3><p>Each app does one thing well. You can open it for two minutes and still get something out of it.</p></article>
+    <article><h3>Privacy written from the code</h3><p>Our privacy policies describe what the apps actually store, checked against the code. We don't sell your data, and you can ask us to delete it any time.</p></article>
+    <article><h3>Coins, not cash</h3><p>Coins in our apps are earned by playing or running. They can't be cashed out, and there are no real-money prizes.</p></article>
+    <article><h3>A real inbox</h3><p>Every email to support goes to the people who build the apps. Bugs, ideas and complaints all get read.</p></article>
+  </div>
+</section>
+
+<section class="support" id="support" aria-labelledby="sup-h">
+  <h2 id="sup-h">Support and policies.</h2>
   <p>Questions, feedback, or want to work with us? Write to <a href="mailto:support@buenoworks.app">support@buenoworks.app</a>.</p>
+  <div class="table" role="table" aria-label="Links for each app">
+    <div class="row head" role="row"><span role="columnheader">App</span><span role="columnheader">Get it</span><span role="columnheader">Privacy</span><span role="columnheader">Delete your data</span></div>
+    <div class="row" role="row"><span role="cell"><b>Stryde</b></span><span role="cell"><a href="https://play.google.com/store/apps/details?id=io.stepearn.step_earn&amp;utm_source=studio&amp;utm_campaign=support" target="_blank" rel="noopener">Google Play</a></span><span role="cell"><a href="https://stryde.buenoworks.app/privacy/">Privacy policy</a></span><span role="cell"><a href="https://stryde.buenoworks.app/delete-account/">Delete account</a></span></div>
+    <div class="row" role="row"><span role="cell"><b>Specimens</b></span><span role="cell"><a href="https://play.google.com/store/apps/details?id=com.vaultrush.game&amp;utm_source=studio&amp;utm_campaign=support" target="_blank" rel="noopener">Google Play</a></span><span role="cell"><a href="https://specimens.buenoworks.app/privacy/">Privacy policy</a></span><span role="cell"><a href="https://specimens.buenoworks.app/delete-account/">Delete account</a></span></div>
+  </div>
 </section>
 </main>
 
 <footer class="foot">
   <span>© 2026 Bueno Works</span>
-  <nav><a href="https://stryde.buenoworks.app">Stryde</a><a href="https://stryde.buenoworks.app/privacy/">Stryde privacy</a><a href="mailto:support@buenoworks.app">support@buenoworks.app</a></nav>
+  <nav aria-label="Footer"><a href="https://stryde.buenoworks.app">Stryde</a><a href="https://specimens.buenoworks.app">Specimens</a><a href="https://stryde.buenoworks.app/privacy/">Stryde privacy</a><a href="https://specimens.buenoworks.app/privacy/">Specimens privacy</a><a href="mailto:support@buenoworks.app">support@buenoworks.app</a></nav>
 </footer>
 
 <script src="/config.js"></script>
@@ -97,7 +146,7 @@
       btn.disabled = true; const label = btn.textContent; btn.textContent = 'Adding you…';
       try {
         const r = await fetch(`${WAITLIST.url}/rest/v1/waitlist`, { method: 'POST', headers: { apikey: WAITLIST.key, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, app: form.dataset.app, source: form.dataset.source }) });
-        if (r.ok || r.status === 409) { note.className = 'join-note ok'; note.textContent = 'You’re on the list. We’ll write once, when Specimens opens.'; form.reset(); btn.textContent = 'You’re on the list'; return; }
+        if (r.ok || r.status === 409) { note.className = 'join-note ok'; note.textContent = 'You’re on the list. We’ll write once, when Specimens reaches the App Store.'; form.reset(); btn.textContent = 'You’re on the list'; return; }
         throw new Error(String(r.status));
       } catch { note.className = 'join-note err'; note.textContent = 'Couldn’t add you just now. Try again, or email support@buenoworks.app.'; btn.disabled = false; btn.textContent = label; }
     });
