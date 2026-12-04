@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bueno Works · Small games and apps</title>
+<meta name="description" content="Bueno Works makes small games and apps: Stryde, a running game where you claim your city, and Specimens, a naturalist logic puzzle. Both coming soon.">
+<meta name="theme-color" content="#f3eee5">
+<meta property="og:title" content="Bueno Works">
+<meta property="og:description" content="Small games and apps. Stryde and Specimens, coming soon.">
+<meta property="og:image" content="https://buenoworks.app/img/specimens-icon.png">
+<link rel="icon" href="/img/specimens-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head><body>
+<header class="bar">
+  <a class="mark" href="/">bueno <i>works</i></a>
+  <nav><a href="#stryde">Stryde</a><a href="#specimens">Specimens</a><a href="mailto:support@buenoworks.app">Contact</a></nav>
+</header>
+
+<main>
+<section class="intro">
+  <h1>Small games and apps for the in-between moments.</h1>
+  <p>Bueno Works is an independent studio. We make things you open on a run, on a commute, or with a cup of tea, and close feeling a little better.</p>
+</section>
+
+<section class="world stryde" id="stryde" aria-labelledby="stryde-h">
+  <div class="world-in reveal">
+    <div>
+      <div class="app-head"><img src="/img/stryde-icon.png" alt=""><div><h3>Stryde</h3><small>Running · Coming soon</small></div></div>
+      <h2 id="stryde-h">Run a loop. <em>Own the land</em> inside it.</h2>
+      <p>Close a loop on a run and the streets inside are yours, until someone takes them back. Coins for every kilometre, rival runners, and every run replayed in 3D.</p>
+      <a class="cta" href="https://stryde.buenoworks.app">See Stryde <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <svg class="stryde-map" viewBox="0 0 520 420" role="img" aria-label="A night street map where a lime running loop closes and the blocks inside light up">
+      <rect width="520" height="420" fill="#0a0d12"/>
+      <g fill="#151c26">
+        <rect x="14" y="14" width="96" height="86" rx="5"/><rect x="124" y="14" width="110" height="86" rx="5"/><rect x="248" y="14" width="80" height="86" rx="5"/><rect x="342" y="14" width="164" height="86" rx="5"/>
+        <rect x="14" y="114" width="96" height="92" rx="5"/><rect x="124" y="114" width="110" height="92" rx="5"/><rect x="248" y="114" width="80" height="92" rx="5"/><rect x="342" y="114" width="76" height="92" rx="5"/><rect x="432" y="114" width="74" height="92" rx="5" fill="#10231a"/>
+        <rect x="14" y="220" width="96" height="86" rx="5" fill="#10231a"/><rect x="124" y="220" width="110" height="86" rx="5"/><rect x="248" y="220" width="80" height="86" rx="5"/><rect x="342" y="220" width="164" height="86" rx="5"/>
+        <rect x="14" y="320" width="96" height="86" rx="5"/><rect x="124" y="320" width="110" height="86" rx="5"/><rect x="248" y="320" width="80" height="86" rx="5"/><rect x="342" y="320" width="164" height="86" rx="5"/>
+      </g>
+      <path class="land" d="M117 107 H335 V213 H241 V313 H117 Z" fill="#b6ff3a" fill-opacity="0.24"/>
+      <path class="loop" d="M117 107 H335 V213 H241 V313 H117 Z" fill="none" stroke="#b6ff3a" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="117" cy="107" r="9" fill="#fff" stroke="#b6ff3a" stroke-width="3"/>
+    </svg>
+  </div>
+</section>
+
+<section class="world specimens flip" id="specimens" aria-labelledby="spec-h">
+  <div class="world-in reveal">
+    <div>
+      <div class="app-head"><img src="/img/specimens-icon.png" alt=""><div><h3>Specimens</h3><small>Logic puzzle · Coming soon</small></div></div>
+      <h2 id="spec-h">A cabinet of puzzles, <em>one specimen at a time.</em></h2>
+      <ul class="rules">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg><span>Place one specimen in every row, every column and every region.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M6 6l12 12"/></svg><span>No two specimens may touch, not even corner to corner.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>Over a thousand puzzles, each with exactly one answer, never a guess.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M9 3v6m6-6v6"/></svg><span>A new Daily Puzzle each morning, and 18 living specimens to collect in your journal.</span></li>
+      </ul>
+      <form class="join" data-app="specimens" data-source="buenoworks-home" novalidate>
+        <label class="sr-only" for="email-s">Email address</label>
+        <input id="email-s" type="email" name="email" placeholder="your@email.com" autocomplete="email" required>
+        <input class="trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit">Tell me at launch</button>
+      </form>
+      <p class="join-note" aria-live="polite">One email when Specimens opens. Nothing else.</p>
+    </div>
+    <div class="drawer" role="img" aria-label="A specimen drawer with a blue morpho and a monarch butterfly, wings slowly beating">
+      <div class="pin m1"><img class="wl" src="/img/blue_morpho_wing_left.png" alt=""><img class="wr" src="/img/blue_morpho_wing_right.png" alt=""><img src="/img/blue_morpho_body.png" alt=""><img src="/img/blue_morpho_antenna_left.png" alt=""><img src="/img/blue_morpho_antenna_right.png" alt=""></div>
+      <div class="pin m2"><img class="wl" src="/img/monarch_wing_left.png" alt=""><img class="wr" src="/img/monarch_wing_right.png" alt=""><img src="/img/monarch_body.png" alt=""><img src="/img/monarch_antenna_left.png" alt=""><img src="/img/monarch_antenna_right.png" alt=""></div>
+      <span class="label l1">Morpho peleides</span>
+      <span class="label l2">Danaus plexippus</span>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <h2>Say hello.</h2>
+  <p>Questions, feedback, or want to work with us? Write to <a href="mailto:support@buenoworks.app">support@buenoworks.app</a>.</p>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Bueno Works</span>
+  <nav><a href="https://stryde.buenoworks.app">Stryde</a><a href="https://stryde.buenoworks.app/privacy/">Stryde privacy</a><a href="mailto:support@buenoworks.app">support@buenoworks.app</a></nav>
+</footer>
+
+<script src="/config.js"></script>
+<script>
+(() => {
+  document.querySelectorAll('form.join').forEach((form) => {
+    const note = form.nextElementSibling, btn = form.querySelector('button'), input = form.querySelector('input[type=email]');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (form.company.value) return;
+      const email = input.value.trim();
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { note.className = 'join-note err'; note.textContent = 'That email doesn’t look right. Check it and try again.'; input.focus(); return; }
+      btn.disabled = true; const label = btn.textContent; btn.textContent = 'Adding you…';
+      try {
+        const r = await fetch(`${WAITLIST.url}/rest/v1/waitlist`, { method: 'POST', headers: { apikey: WAITLIST.key, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, app: form.dataset.app, source: form.dataset.source }) });
+        if (r.ok || r.status === 409) { note.className = 'join-note ok'; note.textContent = 'You’re on the list. We’ll write once, when Specimens opens.'; form.reset(); btn.textContent = 'You’re on the list'; return; }
+        throw new Error(String(r.status));
+      } catch { note.className = 'join-note err'; note.textContent = 'Couldn’t add you just now. Try again, or email support@buenoworks.app.'; btn.disabled = false; btn.textContent = label; }
+    });
+  });
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: 0.2 }) : null;
+  document.querySelectorAll('.reveal').forEach((el) => (io ? io.observe(el) : el.classList.add('in')));
+})();
+</script>
+</body></html>
