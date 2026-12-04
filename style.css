@@ -111,3 +111,6 @@ p { text-wrap: pretty; }
 .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); }
 .js .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } .stryde-map .loop { stroke-dashoffset: 0; } .stryde-map .land { opacity: 1; } .in .stryde-map .loop, .in .stryde-map .land { animation: none; } }
+
+.stryde .cta.ghost { background: transparent; color: #f2f5f8; box-shadow: inset 0 0 0 1.5px #3a4656; margin-left: 8px; }
+.stryde .cta.ghost:hover { box-shadow: inset 0 0 0 1.5px var(--lime); }
